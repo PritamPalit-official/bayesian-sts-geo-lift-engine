@@ -1,0 +1,385 @@
+{
+  "dataset": {
+    "source": "deterministic_synthetic_seed_42",
+    "n_days": 180,
+    "start_date": "2025-07-01",
+    "end_date": "2025-12-27",
+    "intervention_day": 121,
+    "intervention_date": "2025-10-29",
+    "pre_days": 120,
+    "post_days": 60,
+    "n_control_markets": 24,
+    "n_treated_markets": 3,
+    "treated_markets": [
+      "BLR_Metro",
+      "MUM_Metro",
+      "HYD_Metro"
+    ],
+    "true_planted_lift_pct": {
+      "BLR_Metro": 12.211,
+      "MUM_Metro": 11.31,
+      "HYD_Metro": 10.909,
+      "Aggregate": 11.518
+    }
+  },
+  "aggregate_impact": {
+    "target_name": "Aggregate_Treated",
+    "intervention_day": 121,
+    "intervention_date": "2025-10-29",
+    "post_actual_total": 34384112.7,
+    "post_counterfactual_total": 30921821.61,
+    "cumulative_lift_abs": 3462291.09,
+    "cumulative_lift_ci_lower": 3294816.26,
+    "cumulative_lift_ci_upper": 3623888.95,
+    "cumulative_lift_pct": 11.1969,
+    "cumulative_lift_pct_lower": 10.5979,
+    "cumulative_lift_pct_upper": 11.7811,
+    "avg_daily_lift_abs": 57704.85,
+    "tail_p_value": 0.001,
+    "posterior_prob_positive": 1.0,
+    "pre_r2": 0.9858,
+    "pre_mape": 0.7268,
+    "pre_rmse": 4160.01,
+    "ridge_alpha": 2.1761,
+    "top_control_weights": {
+      "CTRL_04": 0.1269,
+      "CTRL_12": 0.0855,
+      "CTRL_20": 0.0757,
+      "CTRL_07": 0.0733,
+      "CTRL_05": 0.0636
+    }
+  },
+  "market_impacts": {
+    "BLR_Metro": {
+      "target_name": "BLR_Metro",
+      "intervention_day": 121,
+      "intervention_date": "2025-10-29",
+      "post_actual_total": 12057003.36,
+      "post_counterfactual_total": 10757420.92,
+      "cumulative_lift_abs": 1299582.44,
+      "cumulative_lift_ci_lower": 1232531.05,
+      "cumulative_lift_ci_upper": 1368025.16,
+      "cumulative_lift_pct": 12.0808,
+      "cumulative_lift_pct_lower": 11.3865,
+      "cumulative_lift_pct_upper": 12.7985,
+      "avg_daily_lift_abs": 21659.71,
+      "tail_p_value": 0.001,
+      "posterior_prob_positive": 1.0,
+      "pre_r2": 0.9696,
+      "pre_mape": 1.0537,
+      "pre_rmse": 2130.16,
+      "ridge_alpha": 2.843,
+      "top_control_weights": {
+        "CTRL_12": 0.1615,
+        "CTRL_07": 0.1426,
+        "CTRL_13": 0.0926,
+        "CTRL_04": 0.09,
+        "CTRL_24": 0.0793
+      }
+    },
+    "MUM_Metro": {
+      "target_name": "MUM_Metro",
+      "intervention_day": 121,
+      "intervention_date": "2025-10-29",
+      "post_actual_total": 13310929.68,
+      "post_counterfactual_total": 12033179.4,
+      "cumulative_lift_abs": 1277750.28,
+      "cumulative_lift_ci_lower": 1195296.52,
+      "cumulative_lift_ci_upper": 1359346.31,
+      "cumulative_lift_pct": 10.6186,
+      "cumulative_lift_pct_lower": 9.8657,
+      "cumulative_lift_pct_upper": 11.3738,
+      "avg_daily_lift_abs": 21295.84,
+      "tail_p_value": 0.001,
+      "posterior_prob_positive": 1.0,
+      "pre_r2": 0.9677,
+      "pre_mape": 1.0873,
+      "pre_rmse": 2438.31,
+      "ridge_alpha": 3.7818,
+      "top_control_weights": {
+        "CTRL_04": 0.1129,
+        "CTRL_17": 0.0835,
+        "CTRL_20": 0.0741,
+        "CTRL_21": 0.0662,
+        "CTRL_05": 0.0631
+      }
+    },
+    "HYD_Metro": {
+      "target_name": "HYD_Metro",
+      "intervention_day": 121,
+      "intervention_date": "2025-10-29",
+      "post_actual_total": 9016179.66,
+      "post_counterfactual_total": 8129379.48,
+      "cumulative_lift_abs": 886800.18,
+      "cumulative_lift_ci_lower": 828777.5,
+      "cumulative_lift_ci_upper": 944590.03,
+      "cumulative_lift_pct": 10.9086,
+      "cumulative_lift_pct_lower": 10.1226,
+      "cumulative_lift_pct_upper": 11.7027,
+      "avg_daily_lift_abs": 14780.0,
+      "tail_p_value": 0.001,
+      "posterior_prob_positive": 1.0,
+      "pre_r2": 0.9724,
+      "pre_mape": 1.0001,
+      "pre_rmse": 1571.15,
+      "ridge_alpha": 3.0595,
+      "top_control_weights": {
+        "CTRL_04": 0.0827,
+        "CTRL_18": 0.0815,
+        "CTRL_22": 0.0776,
+        "CTRL_02": 0.0724,
+        "CTRL_16": 0.0647
+      }
+    }
+  },
+  "placebo_falsification": {
+    "spatial_count": 24,
+    "spatial_null_pass_rate": 0.7917,
+    "spatial_median_p_value": 0.433566,
+    "spatial_mean_lift_pct": -0.0333,
+    "spatial_std_lift_pct": 0.9562,
+    "spatial_empirical_rank_p": 0.04,
+    "temporal_aggregate_p_value": 0.855145,
+    "temporal_null_pass_rate": 1.0,
+    "spatial_placebos": [
+      {
+        "market": "CTRL_01",
+        "cumulative_lift_abs": -43637.94,
+        "cumulative_lift_pct": -0.9392,
+        "tail_p_value": 0.497502,
+        "pre_r2": 0.9391,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_02",
+        "cumulative_lift_abs": 42367.72,
+        "cumulative_lift_pct": 0.6394,
+        "tail_p_value": 0.251748,
+        "pre_r2": 0.9484,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_03",
+        "cumulative_lift_abs": -64718.26,
+        "cumulative_lift_pct": -1.9912,
+        "tail_p_value": 0.153846,
+        "pre_r2": 0.9259,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_04",
+        "cumulative_lift_abs": -1561.27,
+        "cumulative_lift_pct": -0.0344,
+        "tail_p_value": 0.927073,
+        "pre_r2": 0.946,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_05",
+        "cumulative_lift_abs": 40663.63,
+        "cumulative_lift_pct": 0.5294,
+        "tail_p_value": 0.221778,
+        "pre_r2": 0.9407,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_06",
+        "cumulative_lift_abs": -2942.29,
+        "cumulative_lift_pct": -0.0535,
+        "tail_p_value": 0.913087,
+        "pre_r2": 0.9242,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_07",
+        "cumulative_lift_abs": 74424.74,
+        "cumulative_lift_pct": 1.5319,
+        "tail_p_value": 0.003996,
+        "pre_r2": 0.9271,
+        "passed_null": false
+      },
+      {
+        "market": "CTRL_08",
+        "cumulative_lift_abs": -5122.72,
+        "cumulative_lift_pct": -0.0714,
+        "tail_p_value": 0.897103,
+        "pre_r2": 0.9456,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_09",
+        "cumulative_lift_abs": 45620.7,
+        "cumulative_lift_pct": 0.8405,
+        "tail_p_value": 0.007992,
+        "pre_r2": 0.9483,
+        "passed_null": false
+      },
+      {
+        "market": "CTRL_10",
+        "cumulative_lift_abs": -50019.97,
+        "cumulative_lift_pct": -1.1402,
+        "tail_p_value": 0.003996,
+        "pre_r2": 0.9452,
+        "passed_null": false
+      },
+      {
+        "market": "CTRL_11",
+        "cumulative_lift_abs": -22492.89,
+        "cumulative_lift_pct": -0.3613,
+        "tail_p_value": 0.461538,
+        "pre_r2": 0.9449,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_12",
+        "cumulative_lift_abs": -49620.91,
+        "cumulative_lift_pct": -1.1995,
+        "tail_p_value": 0.013986,
+        "pre_r2": 0.9388,
+        "passed_null": false
+      },
+      {
+        "market": "CTRL_13",
+        "cumulative_lift_abs": 52390.62,
+        "cumulative_lift_pct": 1.0694,
+        "tail_p_value": 0.609391,
+        "pre_r2": 0.9398,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_14",
+        "cumulative_lift_abs": -24829.07,
+        "cumulative_lift_pct": -0.367,
+        "tail_p_value": 0.531469,
+        "pre_r2": 0.9515,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_15",
+        "cumulative_lift_abs": -10038.19,
+        "cumulative_lift_pct": -0.212,
+        "tail_p_value": 0.657343,
+        "pre_r2": 0.9351,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_16",
+        "cumulative_lift_abs": -7040.3,
+        "cumulative_lift_pct": -0.2686,
+        "tail_p_value": 0.863137,
+        "pre_r2": 0.937,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_17",
+        "cumulative_lift_abs": -145222.39,
+        "cumulative_lift_pct": -1.8515,
+        "tail_p_value": 0.26973,
+        "pre_r2": 0.9578,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_18",
+        "cumulative_lift_abs": -34487.46,
+        "cumulative_lift_pct": -0.4078,
+        "tail_p_value": 0.221778,
+        "pre_r2": 0.9584,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_19",
+        "cumulative_lift_abs": 92750.79,
+        "cumulative_lift_pct": 1.3227,
+        "tail_p_value": 0.20979,
+        "pre_r2": 0.9556,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_20",
+        "cumulative_lift_abs": -10637.53,
+        "cumulative_lift_pct": -0.2531,
+        "tail_p_value": 0.843157,
+        "pre_r2": 0.9244,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_21",
+        "cumulative_lift_abs": 52557.92,
+        "cumulative_lift_pct": 1.2209,
+        "tail_p_value": 0.003996,
+        "pre_r2": 0.9456,
+        "passed_null": false
+      },
+      {
+        "market": "CTRL_22",
+        "cumulative_lift_abs": -7155.45,
+        "cumulative_lift_pct": -0.1122,
+        "tail_p_value": 0.757243,
+        "pre_r2": 0.9334,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_23",
+        "cumulative_lift_abs": 78621.51,
+        "cumulative_lift_pct": 1.1157,
+        "tail_p_value": 0.405594,
+        "pre_r2": 0.945,
+        "passed_null": true
+      },
+      {
+        "market": "CTRL_24",
+        "cumulative_lift_abs": 6205.56,
+        "cumulative_lift_pct": 0.1946,
+        "tail_p_value": 0.645355,
+        "pre_r2": 0.9375,
+        "passed_null": true
+      }
+    ],
+    "temporal_placebos": [
+      {
+        "target_name": "Aggregate_Treated",
+        "placebo_day": 75,
+        "placebo_date": "2025-09-13",
+        "cumulative_lift_abs": -19634.04,
+        "cumulative_lift_pct": -0.0863,
+        "tail_p_value": 0.855145,
+        "pre_r2": 0.9635,
+        "passed_null": true
+      },
+      {
+        "target_name": "BLR_Metro",
+        "placebo_day": 75,
+        "placebo_date": "2025-09-13",
+        "cumulative_lift_abs": -37618.57,
+        "cumulative_lift_pct": -0.474,
+        "tail_p_value": 0.669331,
+        "pre_r2": 0.9381,
+        "passed_null": true
+      },
+      {
+        "target_name": "MUM_Metro",
+        "placebo_day": 75,
+        "placebo_date": "2025-09-13",
+        "cumulative_lift_abs": -4699.99,
+        "cumulative_lift_pct": -0.0532,
+        "tail_p_value": 0.891109,
+        "pre_r2": 0.9321,
+        "passed_null": true
+      },
+      {
+        "target_name": "HYD_Metro",
+        "placebo_day": 75,
+        "placebo_date": "2025-09-13",
+        "cumulative_lift_abs": 17089.9,
+        "cumulative_lift_pct": 0.2857,
+        "tail_p_value": 0.561439,
+        "pre_r2": 0.9411,
+        "passed_null": true
+      }
+    ]
+  },
+  "artifacts": {
+    "causal_impact_chart": "images/causal_impact_3panel.png",
+    "placebo_chart": "images/placebo_falsification.png"
+  }
+}
