@@ -1,5 +1,7 @@
 # Bayesian Structural Time-Series Geo-Lift Counterfactual Engine
 
+**Live Streamlit App:** [https://pritampalit-official-bayesian-sts-geo-lift-engine-app-behwcy.streamlit.app/](https://pritampalit-official-bayesian-sts-geo-lift-engine-app-behwcy.streamlit.app/)
+
 A Bayesian Structural Time-Series (BSTS) and Regularized Synthetic Control engine (`geoliftkit`) for measuring regional campaign counterfactual lift, pointwise & cumulative posterior intervals, and automated spatial/temporal placebo falsification.
 
 ![Counterfactual 3-Panel Causal Impact](images/causal_impact_3panel.png)
